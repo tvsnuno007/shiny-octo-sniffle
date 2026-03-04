@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo HTML Ngẫu Nhiên</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mã Màu Của Bạn Là:</h1>
+        <div class="color-code" id="colorCode">#e0e0e0</div>
+        <button onclick="changeColor()">Tạo Màu Ngẫu Nhiên</button>
+    </div>
+
+    <script>
+        function changeColor() {
+            const randomColor = Math.floor(Math.random() * 16777215).toString(16);
+            const hexColor = "#" + randomColor.padStart(6, '0');
+            
+            document.body.style.backgroundColor = hexColor;
+            document.getElementById('colorCode').textContent = hexColor.toUpperCase();
+        }
+    </script>
+
+</body>
+</html>
